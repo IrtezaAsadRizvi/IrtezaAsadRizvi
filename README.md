@@ -124,16 +124,6 @@ I write up things after I've actually done them. The ones I think held up:
 
 The rest are on [Medium](https://medium.com/@irtezaasadrizvi) — Node internals, V8, Docker, AWS, security incident reports, and a growing pile of AI deep-dives.
 
-### GitHub, by the numbers
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IrtezaAsadRizvi&show_icons=true&hide_border=true&theme=transparent&icon_color=22c55e&title_color=22c55e&text_color=999999" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IrtezaAsadRizvi&layout=compact&hide_border=true&theme=transparent&title_color=22c55e&text_color=999999&langs_count=8" alt="Top languages" height="160">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IrtezaAsadRizvi&hide_border=true&background=00000000&stroke=999999&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideLabels=999999&dates=999999&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" height="160">
-</p>
 
 ### Looking forward
 
