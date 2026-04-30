@@ -1,5 +1,5 @@
 <!--
-  github.com/IrtezaAsadRizvi/IrtezaAsadRizvi — profile readme
+  github.com/IrtezaAsadRizvi/IrtezaAsadRizvi, profile readme
 -->
 
 <h1 align="center">Irteza Asad Rizvi</h1>
@@ -24,13 +24,13 @@
 
 ---
 
-> *"What I cannot create, I do not understand."* — Feynman
+> *"What I cannot create, I do not understand."* - Feynman
 
-I've spent the last seven years shipping web products — mostly the Node.js / Nuxt / React kind that have to stay up while real users are mid-upload. These days I'm pivoting hard into AI: local-first coding agents, Claude Code plugins, MCP servers, and the occasional weekend spent breaking my own classifiers. This page is a snapshot of what I'm building and where my head is at.
+I've spent the last seven years shipping web products, mostly the Node.js / Nuxt / React kind that have to stay up while real users are mid-upload. These days I'm pivoting hard into AI: local-first coding agents, Claude Code plugins, MCP servers, and the occasional weekend spent breaking my own classifiers. This page is a snapshot of what I'm building and where my head is at.
 
 ### Where I work
 
-I'm a Senior Software Engineer at **[TransMedia Inc.](https://www.trmedia.ca/)** (Toronto, remote). Day-to-day I own [freeconvert.com](https://freeconvert.com) and chunks of the wider TransMedia platform, set up the Jenkins + Docker pipeline behind ProPDF, and shipped TrueRCE — an in-house rich-text editor we use as a drop-in TinyMCE replacement. I've been there since 2021 and got promoted into the senior seat in January 2025.
+I'm a Senior Software Engineer at **[TransMedia Inc.](https://www.trmedia.ca/)** (Toronto, remote). Day-to-day I own [freeconvert.com](https://freeconvert.com) and chunks of the wider TransMedia platform, set up the Jenkins + Docker pipeline behind ProPDF, and shipped TrueRCE, an in-house rich-text editor we use as a drop-in TinyMCE replacement. I've been there since 2021 and got promoted into the senior seat in January 2025.
 
 ### What I'm shipping right now
 
@@ -41,7 +41,7 @@ I keep a running list of things I'm actually building, not things I "have experi
 | **[nip](https://github.com/IrtezaAsadRizvi/nip)** | A local-first CLI code agent on top of Gemma + Ollama. ReAct loop, tool-calling, no cloud calls. Reads, writes, refactors code on your machine. |
 | **[claude-human-review](https://github.com/IrtezaAsadRizvi/claude-human-review)** | A Claude Code plugin that narrates every edit the agent makes in plain English. Born out of distrust of silent diffs. |
 | **[article-writing-skills](https://github.com/IrtezaAsadRizvi/article-writing-skills)** | Claude skills modelled on the writing voices of specific engineers and researchers. A testbed for how far prompt-shaped style transfer can go. |
-| **[mern-mcp](https://github.com/IrtezaAsadRizvi/mern-mcp)** | An MCP server that scaffolds full-stack CRUD for MERN apps — Mongoose models through React components — with a preview-before-apply step so the agent stays on a leash. |
+| **[mern-mcp](https://github.com/IrtezaAsadRizvi/mern-mcp)** | An MCP server that scaffolds full-stack CRUD for MERN apps, Mongoose models through React components, with a preview-before-apply step so the agent stays on a leash. |
 | **[bg-remover-ai](https://github.com/IrtezaAsadRizvi/bg-remover-ai)** | A serverless background remover that runs entirely in the browser via ONNX. No uploads, no tracking. An experiment in how much real ML you can ship to the client in 2026. |
 | **[mars-snap](https://github.com/IrtezaAsadRizvi/mars-snap)** | A shader-driven procedural Mars landscape generator with atmosphere, fog, and filmic lighting. Wallpaper-quality PNGs. Pure GLSL. |
 
@@ -49,14 +49,14 @@ A few smaller things I keep maintained: **[EnviroConfig](https://github.com/Irte
 
 ### Current obsessions
 
-- Local-first coding agents — Ollama, Gemma, ReAct loops, the question of how small a model has to be before agency falls apart.
-- Claude Code as a *platform*, not a product. Skills, plugins, hooks, MCP servers — a real surface to build on.
+- Local-first coding agents, Ollama, Gemma, ReAct loops, the question of how small a model has to be before agency falls apart.
+- Claude Code as a *platform*, not a product. Skills, plugins, hooks, MCP servers, a real surface to build on.
 - Adversarial examples in NLP. I trained a spam classifier and then spent a weekend systematically wrecking it; turns out targeted unicode substitutions are still embarrassingly effective. (I suspect this is going to be a recurring theme.)
 - Browser-native inference with ONNX Runtime. The client is more capable than most people are using it for.
 
 ### The stack I actually reach for
 
-Not "things I've touched" — things I'd cheerfully open a fresh repo with on a Monday morning.
+Not "things I've touched", things I'd cheerfully open a fresh repo with on a Monday morning.
 
 **Languages**
 
@@ -116,18 +116,18 @@ Not "things I've touched" — things I'd cheerfully open a fresh repo with on a 
 
 I write up things after I've actually done them. The ones I think held up:
 
-- [Breaking my own spam classifier — a hands-on tour of adversarial examples](https://irtezaasadrizvi.medium.com/breaking-my-own-spam-classifier-a-hands-on-tour-of-adversarial-examples-efe79ae21ece) *(Apr 2026)*
+- [Breaking my own spam classifier, a hands-on tour of adversarial examples](https://irtezaasadrizvi.medium.com/breaking-my-own-spam-classifier-a-hands-on-tour-of-adversarial-examples-efe79ae21ece) *(Apr 2026)*
 - [How Node.js handles 10,000 requests](https://blog.devops.dev/how-node-js-handles-10000-requests-61911c846d45) *(Mar 2026)*
 - [When your VPS gets hacked: how I found a miner running on our server](https://blog.cubed.run/when-your-vps-gets-hacked-how-i-found-a-miner-running-on-our-server-65771b3f532c) *(Dec 2025)*
 - [Dive into V8: how JavaScript gets supercharged (and sometimes slows down)](https://blog.devops.dev/dive-into-v8-how-javascript-gets-supercharged-and-sometimes-slows-down-a21c3f847fa7) *(Aug 2025)*
 - [Turn a phrase into a strong password (and why it works)](https://blog.cubed.run/turn-a-phrase-into-a-strong-password-and-why-it-works-b0eabdce6273) *(Oct 2025)*
 
-The rest are on [Medium](https://medium.com/@irtezaasadrizvi) — Node internals, V8, Docker, AWS, security incident reports, and a growing pile of AI deep-dives.
+The rest are on [Medium](https://medium.com/@irtezaasadrizvi), Node internals, V8, Docker, AWS, security incident reports, and a growing pile of AI deep-dives.
 
 
 ### Looking forward
 
-The thing I most want to figure out in the next year is where the line is between "agent that helpfully drafts" and "agent that quietly makes things worse." Most of my open-source work right now is variations on that question — narrating diffs, previewing changes, keeping the human in the loop without drowning them in approval prompts. If you're working on similar problems, or you want a senior engineer who'll happily ship Node *and* go yak-shave a ReAct loop on the same Tuesday, I'd like to hear from you.
+The thing I most want to figure out in the next year is where the line is between "agent that helpfully drafts" and "agent that quietly makes things worse." Most of my open-source work right now is variations on that question, narrating diffs, previewing changes, keeping the human in the loop without drowning them in approval prompts. If you're working on similar problems, or you want a senior engineer who'll happily ship Node *and* go yak-shave a ReAct loop on the same Tuesday, I'd like to hear from you.
 
 <p>
   <a href="mailto:contact@irteza.dev"><img src="https://img.shields.io/badge/Say%20hi-contact@irteza.dev-22C55E.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Say hi"></a>
