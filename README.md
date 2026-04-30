@@ -2,7 +2,7 @@
   github.com/IrtezaAsadRizvi/IrtezaAsadRizvi, profile readme
 -->
 
-<h1 align="center">Irteza Asad Rizvi</h1>
+<h1 align="center">Irteza Asad</h1>
 
 <p align="center">
   <em>Senior full-stack engineer. Currently obsessed with putting LLMs on a leash.</em>
@@ -13,7 +13,7 @@
   <a href="https://medium.com/@irtezaasadrizvi"><img src="https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white" alt="Medium"></a>
   <a href="https://github.com/IrtezaAsadRizvi"><img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitHub"></a>
   <a href="https://irtezaasadrizvi.github.io"><img src="https://img.shields.io/badge/Portfolio-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:contact@irteza.dev"><img src="https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:irtezaasad@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
