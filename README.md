@@ -16,11 +16,11 @@
   <a href="mailto:irtezaasad@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://img.shields.io/badge/Toronto-Remote-0F766E.svg?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Toronto · Remote">
   <img src="https://img.shields.io/badge/Open_to-AI%20%26%20Full--Stack%20work-22C55E.svg?style=for-the-badge" alt="Open to work">
   <img src="https://komarev.com/ghpvc/?username=IrtezaAsadRizvi&style=for-the-badge&color=22C55E&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+</p> -->
 
 ---
 
