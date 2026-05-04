@@ -65,6 +65,8 @@ Not "things I've touched", things I'd cheerfully open a fresh repo with on a Mon
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=Python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Markdown-000000.svg?style=for-the-badge&logo=Markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Bash-4EAA25.svg?style=for-the-badge&logo=GNU-Bash&logoColor=white" alt="Bash">
 </p>
 
 **Frontend**
@@ -89,6 +91,8 @@ Not "things I've touched", things I'd cheerfully open a fresh repo with on a Mon
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=PostgreSQL&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Redis-FF4438.svg?style=for-the-badge&logo=Redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/Firebase-DD2C00.svg?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=MySQL&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20.svg?style=for-the-badge&logo=Laravel&logoColor=white" alt="Laravel">
 </p>
 
 **Infra & DevOps**
@@ -110,6 +114,9 @@ Not "things I've touched", things I'd cheerfully open a fresh repo with on a Mon
   <img src="https://img.shields.io/badge/Ollama-000000.svg?style=for-the-badge&logo=Ollama&logoColor=white" alt="Ollama">
   <img src="https://img.shields.io/badge/ONNX-005CED.svg?style=for-the-badge&logo=ONNX&logoColor=white" alt="ONNX Runtime">
   <img src="https://img.shields.io/badge/MCP-191919.svg?style=for-the-badge&logo=Anthropic&logoColor=white" alt="Model Context Protocol">
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991.svg?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/Gemini%20CLI-4285F4.svg?style=for-the-badge&logo=google&logoColor=white" alt="Gemini CLI">
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Copilot">
 </p>
 
 ### Writing
@@ -130,5 +137,5 @@ The rest are on [Medium](https://medium.com/@irtezaasadrizvi), Node internals, V
 The thing I most want to figure out in the next year is where the line is between "agent that helpfully drafts" and "agent that quietly makes things worse." Most of my open-source work right now is variations on that question, narrating diffs, previewing changes, keeping the human in the loop without drowning them in approval prompts. If you're working on similar problems, or you want a senior engineer who'll happily ship Node *and* go yak-shave a ReAct loop on the same Tuesday, I'd like to hear from you.
 
 <p>
-  <a href="mailto:contact@irteza.dev"><img src="https://img.shields.io/badge/Say%20hi-contact@irteza.dev-22C55E.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Say hi"></a>
+  <a href="https://irtezaasadrizvi.github.io/contact" target="_blank"><img src="https://img.shields.io/badge/Say%20hi-contact-22C55E.svg?style=for-the-badge&logo=Gmail&logoColor=white" alt="Say hi"></a>
 </p>
